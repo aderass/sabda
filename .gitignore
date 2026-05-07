@@ -1,0 +1,31 @@
+# dependencies
+/node_modules
+
+# next.js build output
+/.next
+/out
+
+# production
+/build
+
+# misc
+.DS_Store
+Thumbs.db
+*.log
+
+# env files
+.env
+.env*.local
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# IDE
+.vscode/
+.idea/
+
+# user-requested exclusions
+/PRD/
+/Tekko is Your Trusted Partner in Mining Operational Technology_files/
+/Tekko is Your Trusted Partner in Mining Operational Technology.html
